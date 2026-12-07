@@ -1,0 +1,24 @@
+{
+  "name": "Ian's Day",
+  "short_name": "Ian's Day",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f5eb",
+  "theme_color": "#f8f5eb",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "./",
+  "description": "주간 칭찬 하트와 일정 관리",
+  "lang": "ko"
+}
